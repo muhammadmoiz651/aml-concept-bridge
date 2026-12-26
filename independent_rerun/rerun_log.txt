@@ -1,0 +1,41 @@
+Run by: Waqar AHmad
+Date (UTC): 2026-12-26 10:45
+Platform: Linux-6.18.67+-x86_64-with-glibc2.39
+Python 3.13.18, numpy 2.1.3, pandas 2.3.3, scipy 1.16.3, scikit-learn 1.6.1
+Genes used for HOVON: 20847
+Matches: 21 of 21
+
+     run_by                             analysis     encoder    metric  paper  rerun result
+Waqar AHmad PRIMARY gene->image (HOVON profiles) dinobloom_b   bal_acc  0.317 0.3172  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles) dinobloom_b         p  0.213 0.2128  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles) dinobloom_b null_mean  0.249 0.2487  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles) dinobloom_b  null_p95  0.410 0.4100  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles)    dinov2_b   bal_acc  0.303 0.3033  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles)    dinov2_b null_mean  0.248 0.2481  MATCH
+Waqar AHmad PRIMARY gene->image (HOVON profiles)    dinov2_b  null_p95  0.377 0.3775  MATCH
+Waqar AHmad                  image->gene (HOVON) dinobloom_b   bal_acc  0.506 0.5060  MATCH
+Waqar AHmad                  image->gene (HOVON)    dinov2_b   bal_acc  0.497 0.4974  MATCH
+Waqar AHmad                  BeatAML image->gene dinobloom_b   bal_acc  0.530 0.5301  MATCH
+Waqar AHmad                  BeatAML image->gene dinobloom_b     ci_lo  0.425 0.4246  MATCH
+Waqar AHmad                  BeatAML image->gene dinobloom_b     ci_hi  0.625 0.6250  MATCH
+Waqar AHmad                  BeatAML image->gene dinobloom_b         p  0.005 0.0050  MATCH
+Waqar AHmad                  BeatAML image->gene    dinov2_b   bal_acc  0.531 0.5306  MATCH
+Waqar AHmad                  BeatAML image->gene    dinov2_b    p_holm  0.006 0.0060  MATCH
+Waqar AHmad                  BeatAML gene->image dinobloom_b   bal_acc  0.473 0.4732  MATCH
+Waqar AHmad                  BeatAML gene->image dinobloom_b    p_holm  0.028 0.0280  MATCH
+Waqar AHmad                  BeatAML gene->image    dinov2_b   bal_acc  0.414 0.4143  MATCH
+Waqar AHmad                  BeatAML gene->image    dinov2_b    p_holm  0.028 0.0280  MATCH
+Waqar AHmad            BeatAML textbook profiles        none   bal_acc  0.391 0.3905  MATCH
+Waqar AHmad            BeatAML textbook profiles        none         p  0.069 0.0689  MATCH
+
+BeatAML full output:
+                analysis     encoder   n  bal_acc    ci_lo    ci_hi  null_mean  null_p95        p  p_permuted_concepts  p_matched_genes   p_holm
+             image->gene dinobloom_b 189 0.530077 0.424636 0.624975   0.252719  0.409034 0.004995               0.0043         0.007992      NaN
+image->gene, marrow only dinobloom_b 117 0.581664 0.449658 0.690449   0.253691  0.424495 0.002997                  NaN              NaN      NaN
+ image->gene, blood only dinobloom_b  66 0.442693 0.275125 0.615339   0.251361  0.450235 0.056943                  NaN              NaN      NaN
+             gene->image dinobloom_b 129 0.473231 0.391265 0.552882   0.249302  0.411035 0.016983                  NaN              NaN 0.027972
+             image->gene    dinov2_b 189 0.530554 0.431142 0.627338   0.252829  0.407484 0.001998               0.0016         0.010989 0.005994
+image->gene, marrow only    dinov2_b 117 0.573844 0.445698 0.685814   0.251677  0.424514 0.000999                  NaN              NaN      NaN
+ image->gene, blood only    dinov2_b  66 0.504981 0.356402 0.641620   0.254362  0.444186 0.018981                  NaN              NaN      NaN
+             gene->image    dinov2_b 129 0.414274 0.333430 0.495841   0.247764  0.372698 0.013986                  NaN              NaN 0.027972
+       textbook profiles        none 189 0.390451 0.306943 0.484254   0.250025  0.409801 0.068931                  NaN              NaN      NaN
