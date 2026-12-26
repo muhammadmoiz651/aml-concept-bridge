@@ -42,17 +42,19 @@ Expected: primary balanced accuracy 0.317 (p = 0.213); BeatAML image→gene 0.53
 - Raw null draws and bootstrap indices are not stored; they follow from the seeds above.
 - Chronology: the BeatAML audit (Amendment 4) was run once to test the code before that amendment was committed; HOVON and MILE audits were run after their amendments were committed.
 
-## Chronology (fill in from `git log` before submission)
+## Chronology (from the repository's commit history)
 
-The diff of each amendment against the previous version is shown by `git log -p plan/` once the folder is committed.
+Each plan document was committed to this public repository at the time below; the dates are GitHub's own commit timestamps. The copies in `plan/` were added later for convenience and are identical to the committed originals.
 
-| Document | Date | Commit SHA |
-|---|---|---|
-| Analysis plan and Amendment 1 | 3 and 9 Nov 2026 | |
-| Amendment 2 | 16 Dec 2026 | |
-| Amendment 3 (BeatAML) | 16 Dec 2026 | 93d37e0 |
-| Amendment 4 | 21 Dec 2026 | |
-| Amendment 5 | 23 Dec 2026 | |
+| Document | Written | Commit | Committed (UTC+5) | Where in that commit |
+|---|---|---|---|---|
+| Analysis plan and Amendment 1 | 3 and 9 Nov 2026 | 676728e | 10 Nov 2026 12:21 | `aml-concept-bridge.zip` → `preregistration/concept_bridge_prereg.md` |
+| Amendment 2 (average ranks, GAPDH) | 16 Dec 2026 | cfc1d97 | 16 Dec 2026 19:49 | `github_upload.zip` → `preregistration/amendment2.md` |
+| Amendment 3 (BeatAML) | 16 Dec 2026 | 93d37e0 | 16 Dec 2026 14:39 | `amendment3_beataml.md` |
+| Amendment 4 (audit) | 21 Dec 2026 | 1c264e9 | 21 Dec 2026 22:04 | `amendment4.md` |
+| Amendment 5 (second audit) | 23 Dec 2026 | 87272ef | 23 Dec 2026 15:48 | `amendment5.md` |
+
+Amendment 2 was written after the first results and changes the tie rule and drops one gene; Amendment 3 was committed before image profiles were applied to BeatAML; the HOVON and MILE audits of Amendments 4 and 5 were run after those commits. `git log -p` shows every change.
 
 ## Data
 
