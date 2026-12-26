@@ -1,0 +1,18 @@
+cohort,step,n
+HOVON,samples with expression,230
+HOVON,label: NPM1,140
+HOVON,label: RUNX1-RUNX1T1,35
+HOVON,label: CBFB-MYH11,34
+HOVON,label: PML-RARA,21
+MILE,samples with expression,916
+MILE,label: Other B-ALL,237
+MILE,label: T-ALL,174
+MILE,label: BCR-ABL1,122
+MILE,label: Normal BM,74
+MILE,label: KMT2A-r,70
+MILE,label: ETV6-RUNX1,58
+MILE,label: High hyperdiploid,40
+MILE,label: RUNX1-RUNX1T1,40
+MILE,label: PML-RARA,37
+MILE,label: TCF3-PBX1,36
+MILE,label: CBFB-MYH11,28

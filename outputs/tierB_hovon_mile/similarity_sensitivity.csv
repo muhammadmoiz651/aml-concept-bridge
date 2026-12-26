@@ -1,0 +1,41 @@
+encoder,direction,task,rule,bal_acc,accuracy,macro_f1
+dinobloom_b,image->gene,HOVON4,Pearson (planned),0.506,0.3435,0.3595
+dinobloom_b,image->gene,HOVON4,Cosine,0.4368,0.3087,0.3213
+dinobloom_b,image->gene,HOVON4,Negative Euclidean,0.3264,0.4043,0.2961
+dinobloom_b,image->gene,HOVON4,"Pearson, unstandardised profiles",0.5616,0.387,0.4153
+dinobloom_b,image->gene,MILE4,Pearson (planned),0.5956,0.6034,0.5773
+dinobloom_b,image->gene,MILE4,Cosine,0.4535,0.419,0.4215
+dinobloom_b,image->gene,MILE4,Negative Euclidean,0.4283,0.3352,0.2937
+dinobloom_b,image->gene,MILE4,"Pearson, unstandardised profiles",0.6376,0.648,0.6058
+dinobloom_b,image->gene,HOVON3,Pearson (planned),0.6795,0.6444,0.6462
+dinobloom_b,image->gene,HOVON3,Cosine,0.6535,0.6222,0.6288
+dinobloom_b,image->gene,HOVON3,Negative Euclidean,0.5615,0.5778,0.5624
+dinobloom_b,image->gene,HOVON3,"Pearson, unstandardised profiles",0.6996,0.6667,0.6599
+dinobloom_b,image->gene,MILE3,Pearson (planned),0.5752,0.5524,0.5518
+dinobloom_b,image->gene,MILE3,Cosine,0.5138,0.4952,0.4867
+dinobloom_b,image->gene,MILE3,Negative Euclidean,0.4578,0.4762,0.4421
+dinobloom_b,image->gene,MILE3,"Pearson, unstandardised profiles",0.6033,0.5714,0.5639
+dinobloom_b,gene->image,PRIMARY_HOVON4,Pearson (planned),0.3172,0.3101,0.3099
+dinobloom_b,gene->image,PRIMARY_HOVON4,Cosine,0.2987,0.2868,0.2932
+dinobloom_b,gene->image,PRIMARY_HOVON4,Negative Euclidean,0.2905,0.2946,0.2786
+dinobloom_b,gene->image,PRIMARY_HOVON4,"Pearson, unstandardised profiles",0.3884,0.3876,0.3792
+dinov2_b,image->gene,HOVON4,Pearson (planned),0.4974,0.3435,0.35
+dinov2_b,image->gene,HOVON4,Cosine,0.3762,0.2739,0.2712
+dinov2_b,image->gene,HOVON4,Negative Euclidean,0.3905,0.4261,0.3078
+dinov2_b,image->gene,HOVON4,"Pearson, unstandardised profiles",0.5338,0.3348,0.3621
+dinov2_b,image->gene,MILE4,Pearson (planned),0.4007,0.3408,0.3719
+dinov2_b,image->gene,MILE4,Cosine,0.3639,0.324,0.3327
+dinov2_b,image->gene,MILE4,Negative Euclidean,0.3889,0.3017,0.3183
+dinov2_b,image->gene,MILE4,"Pearson, unstandardised profiles",0.5047,0.4749,0.4807
+dinov2_b,image->gene,HOVON3,Pearson (planned),0.6168,0.6,0.5908
+dinov2_b,image->gene,HOVON3,Cosine,0.4336,0.4333,0.426
+dinov2_b,image->gene,HOVON3,Negative Euclidean,0.4493,0.4111,0.401
+dinov2_b,image->gene,HOVON3,"Pearson, unstandardised profiles",0.6936,0.6667,0.6574
+dinov2_b,image->gene,MILE3,Pearson (planned),0.5876,0.5714,0.5772
+dinov2_b,image->gene,MILE3,Cosine,0.3549,0.3524,0.3488
+dinov2_b,image->gene,MILE3,Negative Euclidean,0.4373,0.4476,0.4375
+dinov2_b,image->gene,MILE3,"Pearson, unstandardised profiles",0.6832,0.6571,0.6538
+dinov2_b,gene->image,PRIMARY_HOVON4,Pearson (planned),0.3033,0.2946,0.2998
+dinov2_b,gene->image,PRIMARY_HOVON4,Cosine,0.3034,0.2946,0.2922
+dinov2_b,gene->image,PRIMARY_HOVON4,Negative Euclidean,0.3386,0.3411,0.3348
+dinov2_b,gene->image,PRIMARY_HOVON4,"Pearson, unstandardised profiles",0.297,0.2946,0.2821

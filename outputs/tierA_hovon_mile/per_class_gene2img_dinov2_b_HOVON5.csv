@@ -1,0 +1,6 @@
+cls,support,n_predicted,precision,recall,f1,encoder,task
+NPM1,36,31,0.2258,0.1944,0.209,dinov2_b,HOVON5
+RUNX1_RUNX1T1,32,26,0.1538,0.125,0.1379,dinov2_b,HOVON5
+CBFB_MYH11,37,52,0.2885,0.4054,0.3371,dinov2_b,HOVON5
+PML_RARA,24,37,0.2973,0.4583,0.3607,dinov2_b,HOVON5
+control,60,43,0.7442,0.5333,0.6214,dinov2_b,HOVON5

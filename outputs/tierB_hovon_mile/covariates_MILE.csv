@@ -1,0 +1,5 @@
+variable,cls,n,summary
+source_name,CBFB-MYH11,28,leukemia patient sample 28
+source_name,Normal BM,74,leukemia patient sample 74
+source_name,PML-RARA,37,leukemia patient sample 37
+source_name,RUNX1-RUNX1T1,40,leukemia patient sample 40

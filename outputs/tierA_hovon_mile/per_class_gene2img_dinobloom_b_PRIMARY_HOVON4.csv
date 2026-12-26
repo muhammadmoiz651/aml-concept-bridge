@@ -1,0 +1,5 @@
+cls,support,n_predicted,precision,recall,f1,encoder,task
+NPM1,36,29,0.3448,0.2778,0.3077,dinobloom_b,PRIMARY_HOVON4
+RUNX1_RUNX1T1,32,27,0.2963,0.25,0.2712,dinobloom_b,PRIMARY_HOVON4
+CBFB_MYH11,37,39,0.3077,0.3243,0.3158,dinobloom_b,PRIMARY_HOVON4
+PML_RARA,24,34,0.2941,0.4167,0.3448,dinobloom_b,PRIMARY_HOVON4

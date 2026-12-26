@@ -1,0 +1,10 @@
+true,blast,promyelocyte,myelocyte,neutrophil,monocyte,eosinophil,basophil,lymphocyte,erythroblast
+blast,2933,77,14,1,144,3,9,111,2
+promyelocyte,24,43,16,0,3,0,2,0,0
+myelocyte,2,11,30,1,5,2,5,1,0
+neutrophil,14,4,17,8233,108,105,70,34,8
+monocyte,77,14,7,27,1611,13,8,32,0
+eosinophil,0,2,4,16,11,378,10,2,1
+basophil,2,0,3,8,1,7,51,5,2
+lymphocyte,133,1,9,23,73,11,13,3622,63
+erythroblast,0,0,0,2,0,0,0,16,60

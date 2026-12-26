@@ -1,0 +1,4 @@
+cls,support,n_predicted,precision,recall,f1,encoder,task
+RUNX1_RUNX1T1,32,30,0.4333,0.4062,0.4194,dinobloom_b,MILE_fusions
+CBFB_MYH11,37,32,0.8438,0.7297,0.7826,dinobloom_b,MILE_fusions
+PML_RARA,24,31,0.3548,0.4583,0.4,dinobloom_b,MILE_fusions
