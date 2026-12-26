@@ -1,0 +1,29 @@
+cls,support,n_predicted,precision,recall,f1,encoder,task,source
+NPM1,140,34,0.7353,0.1786,0.2874,dinobloom_b,HOVON4,image
+RUNX1-RUNX1T1,35,50,0.38,0.5429,0.4471,dinobloom_b,HOVON4,image
+CBFB-MYH11,34,86,0.2326,0.5882,0.3333,dinobloom_b,HOVON4,image
+PML-RARA,21,60,0.25,0.7143,0.3704,dinobloom_b,HOVON4,image
+NPM1,140,72,0.75,0.3857,0.5094,dinobloom_b,HOVON4,textbook
+RUNX1-RUNX1T1,35,48,0.2917,0.4,0.3373,dinobloom_b,HOVON4,textbook
+CBFB-MYH11,34,51,0.098,0.1471,0.1176,dinobloom_b,HOVON4,textbook
+PML-RARA,21,59,0.322,0.9048,0.475,dinobloom_b,HOVON4,textbook
+RUNX1-RUNX1T1,40,23,0.4348,0.25,0.3175,dinobloom_b,MILE4,image
+CBFB-MYH11,28,32,0.7188,0.8214,0.7667,dinobloom_b,MILE4,image
+PML-RARA,37,63,0.3492,0.5946,0.44,dinobloom_b,MILE4,image
+Normal BM,74,61,0.8689,0.7162,0.7852,dinobloom_b,MILE4,image
+RUNX1-RUNX1T1,40,32,0.6562,0.525,0.5833,dinobloom_b,MILE4,textbook
+CBFB-MYH11,28,28,0.6071,0.6071,0.6071,dinobloom_b,MILE4,textbook
+PML-RARA,37,39,0.7436,0.7838,0.7632,dinobloom_b,MILE4,textbook
+Normal BM,74,80,0.925,1.0,0.961,dinobloom_b,MILE4,textbook
+RUNX1-RUNX1T1,35,26,0.6154,0.4571,0.5246,dinobloom_b,HOVON3,image
+CBFB-MYH11,34,32,0.7188,0.6765,0.697,dinobloom_b,HOVON3,image
+PML-RARA,21,32,0.5938,0.9048,0.717,dinobloom_b,HOVON3,image
+RUNX1-RUNX1T1,35,31,0.3871,0.3429,0.3636,dinobloom_b,HOVON3,textbook
+CBFB-MYH11,34,30,0.5,0.4412,0.4688,dinobloom_b,HOVON3,textbook
+PML-RARA,21,29,0.6897,0.9524,0.8,dinobloom_b,HOVON3,textbook
+RUNX1-RUNX1T1,40,22,0.5455,0.3,0.3871,dinobloom_b,MILE3,image
+CBFB-MYH11,28,32,0.6562,0.75,0.7,dinobloom_b,MILE3,image
+PML-RARA,37,51,0.4902,0.6757,0.5682,dinobloom_b,MILE3,image
+RUNX1-RUNX1T1,40,35,0.7143,0.625,0.6667,dinobloom_b,MILE3,textbook
+CBFB-MYH11,28,30,0.6,0.6429,0.6207,dinobloom_b,MILE3,textbook
+PML-RARA,37,40,0.8,0.8649,0.8312,dinobloom_b,MILE3,textbook

@@ -1,0 +1,17 @@
+cls,support,n_predicted,precision,recall,f1,encoder,source
+NPM1,124,33,0.9697,0.2581,0.4076,dinobloom_b,image
+RUNX1-RUNX1T1,13,42,0.2143,0.6923,0.3273,dinobloom_b,image
+CBFB-MYH11,34,57,0.3333,0.5588,0.4176,dinobloom_b,image
+PML-RARA,18,57,0.193,0.6111,0.2933,dinobloom_b,image
+NPM1,124,48,0.4792,0.1855,0.2674,dinobloom_b,textbook
+RUNX1-RUNX1T1,13,45,0.0889,0.3077,0.1379,dinobloom_b,textbook
+CBFB-MYH11,34,37,0.2162,0.2353,0.2254,dinobloom_b,textbook
+PML-RARA,18,59,0.2542,0.8333,0.3896,dinobloom_b,textbook
+NPM1,124,37,0.7297,0.2177,0.3354,dinov2_b,image
+RUNX1-RUNX1T1,13,52,0.1346,0.5385,0.2154,dinov2_b,image
+CBFB-MYH11,34,38,0.5263,0.5882,0.5556,dinov2_b,image
+PML-RARA,18,62,0.2258,0.7778,0.35,dinov2_b,image
+NPM1,124,48,0.4792,0.1855,0.2674,dinov2_b,textbook
+RUNX1-RUNX1T1,13,45,0.0889,0.3077,0.1379,dinov2_b,textbook
+CBFB-MYH11,34,37,0.2162,0.2353,0.2254,dinov2_b,textbook
+PML-RARA,18,59,0.2542,0.8333,0.3896,dinov2_b,textbook

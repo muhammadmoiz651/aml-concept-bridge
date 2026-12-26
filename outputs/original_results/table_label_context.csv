@@ -1,0 +1,8 @@
+setting,backbone,hovon_bal_acc,mile_bal_acc
+zero gene labels (concept bridge),DinoBloom-B,0.506,0.596
+zero gene labels (concept bridge),DINOv2-B,0.497,0.401
+"supervised gene MLP, 1 labels/class",-,0.788,0.697
+"supervised gene MLP, 2 labels/class",-,0.905,0.875
+"supervised gene MLP, 4 labels/class",-,0.965,0.895
+"supervised gene MLP, 8 labels/class",-,0.985,0.949
+"supervised gene MLP, all labels/class",-,0.988,0.977

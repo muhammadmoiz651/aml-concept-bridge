@@ -1,0 +1,10 @@
+concept,spearman_patients
+blast,0.937
+promyelocyte,0.81
+myelocyte,0.623
+neutrophil,0.773
+monocyte,0.767
+eosinophil,0.609
+basophil,0.534
+lymphocyte,0.893
+erythroblast,0.563

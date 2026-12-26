@@ -1,0 +1,2 @@
+task,a,b,delta_ba,ci_lo,ci_hi
+BeatAML4,dinobloom_b,dinov2_b,-0.0005,-0.1149,0.1013

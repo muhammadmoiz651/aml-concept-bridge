@@ -1,0 +1,7 @@
+encoder,stratum,bal_acc,null_mean,null_p95,p
+dinobloom_b,specimen type,0.5301,0.2642,0.339,0.001
+dinobloom_b,centre,0.5301,0.2404,0.315,0.001
+dinobloom_b,within-specimen standardisation,0.5334,,,
+dinov2_b,specimen type,0.5306,0.2572,0.3299,0.001
+dinov2_b,centre,0.5306,0.2412,0.3092,0.001
+dinov2_b,within-specimen standardisation,0.5351,,,

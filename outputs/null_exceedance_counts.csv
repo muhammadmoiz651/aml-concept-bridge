@@ -1,0 +1,45 @@
+source,encoder,task,null,draws,p,exceedances
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_label_permutation,1000,0.001,0
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_label_permutation,1000,0.001,0
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_label_permutation,1000,0.001,0
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_label_permutation,1000,0.001,0
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_random_profiles,1000,0.008,7
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_random_profiles,1000,0.1309,130
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_random_profiles,1000,0.031,30
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_random_profiles,1000,0.016,15
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_label_permutation,1000,0.001,0
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_label_permutation,1000,0.001,0
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_label_permutation,1000,0.001,0
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_label_permutation,1000,0.001,0
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_random_profiles,1000,0.008,7
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_random_profiles,1000,0.006,5
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_random_profiles,1000,0.011,10
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_random_profiles,1000,0.022,21
+summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_random_genes,1000,0.2128,212
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_random_genes,1000,0.032,31
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_random_genes,1000,0.2977,297
+summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_random_genes,1000,0.0769,76
+summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0529,52
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_label_permutation,1000,0.001,0
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_label_permutation,1000,0.0639,63
+summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_label_permutation,1000,0.001,0
+summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_random_genes,1000,0.2278,227
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_random_genes,1000,0.0709,70
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_random_genes,1000,0.3057,305
+summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_random_genes,1000,0.028,27
+summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0669,66
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_label_permutation,1000,0.001,0
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_label_permutation,1000,0.1289,128
+summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_label_permutation,1000,0.001,0
+summary_BeatAML.csv,dinobloom_b,BeatAML4,p_label_permutation,1000,0.001,0
+summary_BeatAML.csv,dinov2_b,BeatAML4,p_label_permutation,1000,0.001,0
+summary_BeatAML.csv,dinobloom_b,BeatAML4,p_random_profiles,1000,0.003,2
+summary_BeatAML.csv,dinov2_b,BeatAML4,p_random_profiles,1000,0.003,2
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_random_genes,1000,0.017,16
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_random_genes,1000,0.011,10
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_random_genes,1000,0.014,13
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_random_genes,1000,0.001,0
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
