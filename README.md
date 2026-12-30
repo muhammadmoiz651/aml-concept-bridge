@@ -1,6 +1,6 @@
 # Evidence package: Concept Bridge (AML smear morphology ↔ gene expression)
 
-This folder lets a third party check the numbers in the manuscript (v7) and rerun the original primary endpoint and the BeatAML analyses. It holds code, plans, cohort manifests, per-sample predictions and every audit output. No raw images or expression files are included; all are public (see Data).
+This folder lets a third party check the numbers in the manuscript (v8) and rerun the original primary endpoint and the BeatAML analyses. It holds code, plans, cohort manifests, per-sample predictions and every audit output. No raw images or expression files are included; all are public (see Data).
 
 ## Contents
 
@@ -19,11 +19,11 @@ This folder lets a third party check the numbers in the manuscript (v7) and reru
 
 ## Seeds and resampling
 
-All random steps use NumPy `RandomState` with fixed seeds stated in the code (seed 0 unless noted; `beataml_eval.py` uses seeds 1 and 2 for two of its exploratory nulls): random-gene nulls seed 0 (1,000 sets); label permutations seed 0 (1,000); random-profile null seed 0 (1,000); conditional and full-pipeline bootstraps seed 0 (2,000); few-label draws seed 0 (200); detector CV `StratifiedKFold(5, shuffle=True, random_state=0)`, nested outer folds `random_state=1`. Bootstrap indices and null draws are therefore regenerated exactly by rerunning the scripts; they are not stored separately. Exceedance counts are stored.
+All random steps use NumPy `RandomState` with fixed seeds stated in the code (seed 0 unless noted; `beataml_eval.py` uses seeds 1 and 2 for two of its exploratory nulls): random-gene nulls seed 0 (1,000 sets); label permutations seed 0 (1,000); random-profile null seed 0 (1,000); expression-matched null seed 1 (1,000 sets); permuted-concept null seed 2 (10,000 permutations, so its smallest p is 1/10,001, against 1/1,001 for the 1,000-draw nulls); conditional and full-pipeline bootstraps seed 0 (2,000); few-label draws seed 0 (200); detector CV `StratifiedKFold(5, shuffle=True, random_state=0)`, nested outer folds `random_state=1`. Bootstrap indices and null draws are therefore regenerated exactly by rerunning the scripts; they are not stored separately. Exceedance counts are stored.
 
 ## Independent rerun on Kaggle
 
-`concept_bridge_independent_rerun.ipynb` runs without any local file: it downloads HOVON (GEO) and BeatAML (GitHub), runs the original primary endpoint, HOVON image→gene and the BeatAML analyses from the released AML-Hehr compositions, and compares 21 values with the manuscript. Upload it to Kaggle (File → Import notebook), switch Internet on and choose Run all; it needs no GPU and runs in about 5 to 10 minutes. It starts from the detector's patient compositions, so it does not re-check the detector itself.
+`concept_bridge_independent_rerun.ipynb` runs without any local file: it downloads HOVON (GEO) and BeatAML (GitHub), runs the original primary endpoint, HOVON image→gene and the BeatAML analyses from the released AML-Hehr compositions, and compares 21 selected values of Tables 6 and 7 with the manuscript. Each unrounded value must round to the printed value (|rerun − paper| ≤ 0.0005); see `REPRODUCTION.md` for why this rule replaced the looser v7 rule. The comparison does not cover raw accuracy, macro-F1, confusion-matrix counts, MILE, Section 4.8 or Table 11. Upload it to Kaggle (File → Import notebook), switch Internet on and choose Run all; it needs no GPU and runs in about 5 to 10 minutes. It starts from the detector's patient compositions, so it does not re-check the detector itself.
 
 ## Rerunning the primary endpoints
 
@@ -34,7 +34,7 @@ PYTHONPATH=code python code/tierA_audit.py --hovon_dir data/hovon_clean --out ru
 PYTHONPATH=code python code/tierB_audit.py
 ```
 
-Expected: primary balanced accuracy 0.317 (p = 0.213); BeatAML image→gene 0.530 (DinoBloom-B) and 0.531 (DINOv2-B). `tierA_audit.py` prints a warning if a reproduced value differs from the paper by more than 0.0015.
+Expected: primary balanced accuracy 0.317 (p = 0.213); BeatAML image→gene 0.530 (DinoBloom-B) and 0.531 (DINOv2-B). `tierA_audit.py` prints a warning if a reproduced value differs from the paper by more than 0.0015; this is a coarse sanity warning only, and the strict full-precision comparison is the one in the notebook.
 
 ## Known limits of this package
 
@@ -59,3 +59,7 @@ Amendment 2 was written after the first results and changes the tie rule and dro
 ## Data
 
 AML-Cytomorphology_MLL_Helmholtz (AML-Hehr) and AML-Cytomorphology_LMU from The Cancer Imaging Archive; GSE14468 (HOVON) and GSE13159 (MILE) from GEO; BeatAML waves 1–4 from https://github.com/biodev/beataml2.0_data.
+
+## Table 8 checks
+
+`outputs/reviewer_checks_v3/` holds the permuted-concept and expression-matched null results for HOVON and MILE (manuscript Table 8), from `code/reviewer_checks_v2.py` run after Amendment 2. Their exceedance counts are in `outputs/null_exceedance_counts.csv`. See `outputs/reviewer_checks_v3/README.txt`.

@@ -1,0 +1,10 @@
+[dinobloom_b] EXPLORATORY reviewer checks
+
+analysis             HOVON 4 classes  MILE 3 fusions + Normal BM  HOVON fusions only  MILE fusions only
+chance                        0.2500                      0.2500              0.3333             0.3333
+image_profiles                0.5060                      0.5956              0.6795             0.5752
+p_permuted_concepts           0.0080                      0.0078              0.0121             0.0300
+permuted_95th                 0.4286                      0.4879              0.6044             0.5453
+p_matched_genes               0.0070                      0.0020              0.0120             0.0360
+matched_95th                  0.4023                      0.4228              0.6022             0.5473
+textbook_no_images            0.4594                      0.7290              0.5788             0.7109

@@ -43,3 +43,23 @@ summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_label_permutation,1
 summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
 summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0
 summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
+original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_permuted_concepts,10000,0.0043,42
+original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_matched_genes,1000,0.007992,7
+original_results/beataml_results.csv,dinov2_b,BeatAML4,p_permuted_concepts,10000,0.0016,15
+original_results/beataml_results.csv,dinov2_b,BeatAML4,p_matched_genes,1000,0.010989,10
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_permuted_concepts,10000,0.007999,79
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_matched_genes,1000,0.006993,6
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.007799,77
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.001998,1
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_permuted_concepts,10000,0.012099,120
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_matched_genes,1000,0.011988,11
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_permuted_concepts,10000,0.029997,299
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_matched_genes,1000,0.035964,35
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_permuted_concepts,10000,0.005099,50
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_matched_genes,1000,0.015984,15
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.139986,1399
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.067932,67
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_permuted_concepts,10000,0.054295,542
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_matched_genes,1000,0.052947,52
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_permuted_concepts,10000,0.037296,372
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_matched_genes,1000,0.022977,22
