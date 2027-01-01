@@ -1,0 +1,23 @@
+tree 50bcada10f6dd1ae29dbb4d7f1198f31cec4cc62
+parent 676728e3384b573c6ceb5d1a2782e23d564cc2f6
+author Muhammad Moiz <moizmister786@gmail.com> 1797413995 +0500
+committer GitHub <noreply@github.com> 1797413995 +0500
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJrIlxsCRC1aQ7uu5UhlAAA/DQQAKKGTeMj4xeets6pSJu62k4m
+ LQ7tjKJ57w6cVTZ0VPX0N9hQ9qgPFJBCF1PnDBjKdX2t4uqjimVh21Hsqt+xlQXq
+ Vvv1dP1tI8/Upai0zEqrlvYmNlnCJqkFtzRSSv+THY0fVJLDhuPh0Fs5EpXNQFga
+ KxjpZFrxIYtOPvdjNsQ/69zY8A1m0AvUyJ9veL/TiGUhln0sWmDWkisUiFuAywGi
+ q+97NGFLQfnGgCI6JtgdZaVy4Ko7AWayU0cb3TGnni/nxyrFAEVzC1szTFccbe00
+ VHeup0f+5H9YPM2ZGeuEazmej4L27gbDkxZmG+11Wt1NiU5igjPXuV0lQoq11RJ6
+ m9DU0b32+n+7TqPlRsQqUEof562huM2KRJSdh8yEo23Rcvjk0NBuVDJ3fVUwo0eL
+ 4SLd2R5akSOm6KYTltlV1PYN3eoJ7tDy0Vx3s0UuQzfuyjSF+Rq4AFlQDj3JqOfW
+ G7+ZrMeLVyFP/nMsGqX4uvoezbBIFVIMOJsDj+LHkWOle4uiWteplpQzVoFfEVHN
+ VVk9+UZJprptFkF0AKdrVaHaZlOd99w53f95i2VOYsoOyO08fMEhjnEB1kqaFAEv
+ MHDCH0me4ugMlvDlaXaIoVKsywrMa8/f249Vdsweazp/vCP5WySk43XO6W9yEnlv
+ aOSIM3LpnOL76/p+BbAL
+ =CmEY
+ -----END PGP SIGNATURE-----
+ 
+
+Amendment 3: BeatAML plan, before analysis

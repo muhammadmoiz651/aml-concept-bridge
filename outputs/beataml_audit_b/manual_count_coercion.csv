@@ -1,0 +1,11 @@
+concept,manual_count,specimen,specimens_of_type,entry_present,non_numeric_set_missing,non_numeric_values,used
+blast,%.Blasts.in.BM,Bone Marrow Aspirate,271,263,1,>90,262
+blast,%.Blasts.in.PB,Peripheral Blood,159,100,2,predominant; rare,98
+monocyte,%.Monocytes.in.PB,Peripheral Blood,159,85,0,,85
+lymphocyte,%.Lymphocytes.in.PB,Peripheral Blood,159,76,0,,76
+neutrophil,%.Neutrophils.in.PB,Peripheral Blood,159,76,0,,76
+eosinophil,%.Eosinophils.in.PB,Peripheral Blood,159,70,0,,70
+basophil,%.Basophils.in.PB,Peripheral Blood,159,64,0,,64
+erythroblast,%.Nucleated.RBCs.in.PB,Peripheral Blood,159,44,0,,44
+myelocyte,%.Immature.Granulocytes.in.PB,Peripheral Blood,159,29,0,,29
+promyelocyte,%.Immature.Granulocytes.in.PB,Peripheral Blood,159,29,0,,29

@@ -1,65 +1,86 @@
-source,encoder,task,null,draws,p,exceedances
-summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_label_permutation,1000,0.001,0
-summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_label_permutation,1000,0.001,0
-summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_label_permutation,1000,0.001,0
-summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_label_permutation,1000,0.001,0
-summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_random_profiles,1000,0.008,7
-summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_random_profiles,1000,0.1309,130
-summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_random_profiles,1000,0.031,30
-summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_random_profiles,1000,0.016,15
-summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_label_permutation,1000,0.001,0
-summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_label_permutation,1000,0.001,0
-summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_label_permutation,1000,0.001,0
-summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_label_permutation,1000,0.001,0
-summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_random_profiles,1000,0.008,7
-summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_random_profiles,1000,0.006,5
-summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_random_profiles,1000,0.011,10
-summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_random_profiles,1000,0.022,21
-summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_random_genes,1000,0.2128,212
-summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_random_genes,1000,0.032,31
-summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_random_genes,1000,0.2977,297
-summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_random_genes,1000,0.0769,76
-summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0529,52
-summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_label_permutation,1000,0.001,0
-summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_label_permutation,1000,0.0639,63
-summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_label_permutation,1000,0.001,0
-summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_random_genes,1000,0.2278,227
-summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_random_genes,1000,0.0709,70
-summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_random_genes,1000,0.3057,305
-summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_random_genes,1000,0.028,27
-summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0669,66
-summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_label_permutation,1000,0.001,0
-summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_label_permutation,1000,0.1289,128
-summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_label_permutation,1000,0.001,0
-summary_BeatAML.csv,dinobloom_b,BeatAML4,p_label_permutation,1000,0.001,0
-summary_BeatAML.csv,dinov2_b,BeatAML4,p_label_permutation,1000,0.001,0
-summary_BeatAML.csv,dinobloom_b,BeatAML4,p_random_profiles,1000,0.003,2
-summary_BeatAML.csv,dinov2_b,BeatAML4,p_random_profiles,1000,0.003,2
-summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_random_genes,1000,0.017,16
-summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_random_genes,1000,0.011,10
-summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_random_genes,1000,0.014,13
-summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_random_genes,1000,0.001,0
-summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0
-summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
-summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0
-summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0
-original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_permuted_concepts,10000,0.0043,42
-original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_matched_genes,1000,0.007992,7
-original_results/beataml_results.csv,dinov2_b,BeatAML4,p_permuted_concepts,10000,0.0016,15
-original_results/beataml_results.csv,dinov2_b,BeatAML4,p_matched_genes,1000,0.010989,10
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_permuted_concepts,10000,0.007999,79
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_matched_genes,1000,0.006993,6
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.007799,77
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.001998,1
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_permuted_concepts,10000,0.012099,120
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_matched_genes,1000,0.011988,11
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_permuted_concepts,10000,0.029997,299
-reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_matched_genes,1000,0.035964,35
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_permuted_concepts,10000,0.005099,50
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_matched_genes,1000,0.015984,15
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.139986,1399
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.067932,67
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_permuted_concepts,10000,0.054295,542
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_matched_genes,1000,0.052947,52
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_permuted_concepts,10000,0.037296,372
-reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_matched_genes,1000,0.022977,22
+source,encoder,task,null,draws,p,exceedances,note
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON4,p_random_profiles,1000,0.008,7,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE4,p_random_profiles,1000,0.1309,130,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,HOVON3,p_random_profiles,1000,0.031,30,k from p stored at full precision
+summary_img2gene_dinov2_b.csv,dinov2_b,MILE3,p_random_profiles,1000,0.016,15,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON4,p_random_profiles,1000,0.008,7,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE4,p_random_profiles,1000,0.006,5,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,HOVON3,p_random_profiles,1000,0.011,10,k from p stored at full precision
+summary_img2gene_dinobloom_b.csv,dinobloom_b,MILE3,p_random_profiles,1000,0.022,21,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_random_genes,1000,0.2128,212,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_random_genes,1000,0.032,31,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_random_genes,1000,0.2977,297,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_random_genes,1000,0.0769,76,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0529,52,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON5,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,HOVON_fusions,p_label_permutation,1000,0.0639,63,k from p stored at full precision
+summary_gene2img_dinobloom_b.csv,dinobloom_b,MILE_fusions,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_random_genes,1000,0.2278,227,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_random_genes,1000,0.0709,70,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_random_genes,1000,0.3057,305,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_random_genes,1000,0.028,27,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,PRIMARY_HOVON4,p_label_permutation,1000,0.0669,66,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON5,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,HOVON_fusions,p_label_permutation,1000,0.1289,128,k from p stored at full precision
+summary_gene2img_dinov2_b.csv,dinov2_b,MILE_fusions,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_BeatAML.csv,dinobloom_b,BeatAML4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_BeatAML.csv,dinov2_b,BeatAML4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_BeatAML.csv,dinobloom_b,BeatAML4,p_random_profiles,1000,0.003,2,k from p stored at full precision
+summary_BeatAML.csv,dinov2_b,BeatAML4,p_random_profiles,1000,0.003,2,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_random_genes,1000,0.017,16,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_random_genes,1000,0.011,10,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_random_genes,1000,0.014,13,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_random_genes,1000,0.001,0,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinobloom_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML4,p_label_permutation,1000,0.001,0,k from p stored at full precision
+summary_gene2img_BeatAML.csv,dinov2_b,gene2img BeatAML_fusions,p_label_permutation,1000,0.001,0,k from p stored at full precision
+original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_permuted_concepts,10000,0.0043,42,k from p stored at full precision
+original_results/beataml_results.csv,dinobloom_b,BeatAML4,p_matched_genes,1000,0.007992,7,k from p stored at full precision
+original_results/beataml_results.csv,dinov2_b,BeatAML4,p_permuted_concepts,10000,0.0016,15,k from p stored at full precision
+original_results/beataml_results.csv,dinov2_b,BeatAML4,p_matched_genes,1000,0.010989,10,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_permuted_concepts,10000,0.007999,79,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON 4 classes,p_matched_genes,1000,0.006993,6,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.007799,77,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.001998,1,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_permuted_concepts,10000,0.012099,120,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,HOVON fusions only,p_matched_genes,1000,0.011988,11,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_permuted_concepts,10000,0.029997,299,k from p stored at full precision
+reviewer_checks_v3/dinobloom_b/checks.csv,dinobloom_b,MILE fusions only,p_matched_genes,1000,0.035964,35,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_permuted_concepts,10000,0.005099,50,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON 4 classes,p_matched_genes,1000,0.015984,15,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_permuted_concepts,10000,0.139986,1399,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE 3 fusions + Normal BM,p_matched_genes,1000,0.067932,67,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_permuted_concepts,10000,0.054295,542,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,HOVON fusions only,p_matched_genes,1000,0.052947,52,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_permuted_concepts,10000,0.037296,372,k from p stored at full precision
+reviewer_checks_v3/dinov2_b/checks.csv,dinov2_b,MILE fusions only,p_matched_genes,1000,0.022977,22,k from p stored at full precision
+original_results/table_main.csv,dinobloom_b,PRIMARY gene->image HOVON4,p_random_genes (planned),1000,0.212787,212,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinobloom_b,gene->image HOVON5,p_random_genes (planned),1000,0.031968,31,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinobloom_b,image->gene HOVON4 (Table 6),p_random_genes (planned),1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinobloom_b,image->gene MILE4 (Table 6),p_random_genes (planned),1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinov2_b,PRIMARY gene->image HOVON4,p_random_genes (planned),1000,0.227772,227,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinov2_b,gene->image HOVON5,p_random_genes (planned),1000,0.070929,70,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinov2_b,image->gene HOVON4 (Table 6),p_random_genes (planned),1000,0.001998,1,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+original_results/table_main.csv,dinov2_b,image->gene MILE4 (Table 6),p_random_genes (planned),1000,0.026973,26,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+beataml_trace/exceedance_counts_BeatAML.csv,dinobloom_b,BeatAML image->gene (Table 7),p_random_genes (planned),1000,0.004995,4,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinobloom_b,"BeatAML image->gene, marrow only (Table 7)",p_random_genes (planned),1000,0.002997,2,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinobloom_b,"BeatAML image->gene, blood only (Table 7)",p_random_genes (planned),1000,0.056943,56,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinobloom_b,BeatAML gene->image (Table 7),p_random_genes (planned),1000,0.016983,16,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinov2_b,BeatAML image->gene (Table 7),p_random_genes (planned),1000,0.001998,1,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinov2_b,"BeatAML image->gene, marrow only (Table 7)",p_random_genes (planned),1000,0.000999,0,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinov2_b,"BeatAML image->gene, blood only (Table 7)",p_random_genes (planned),1000,0.018981,18,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,dinov2_b,BeatAML gene->image (Table 7),p_random_genes (planned),1000,0.013986,13,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_trace/exceedance_counts_BeatAML.csv,none,BeatAML textbook profiles (Table 7),p_random_genes (planned),1000,0.068931,68,k counted directly from the stored null vector (beataml_trace/null_vectors_BeatAML.csv.gz)
+beataml_audit_b/stratified_permutation.csv,dinobloom_b,BeatAML4 label permutation within specimen type,p_stratified_label_permutation,1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+beataml_audit_b/stratified_permutation.csv,dinobloom_b,BeatAML4 label permutation within centre,p_stratified_label_permutation,1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+beataml_audit_b/stratified_permutation.csv,dinov2_b,BeatAML4 label permutation within specimen type,p_stratified_label_permutation,1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p
+beataml_audit_b/stratified_permutation.csv,dinov2_b,BeatAML4 label permutation within centre,p_stratified_label_permutation,1000,0.000999,0,k is the only integer for which (1+k)/1001 rounds to the stored 4-decimal p

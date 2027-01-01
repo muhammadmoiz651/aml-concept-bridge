@@ -1,0 +1,5 @@
+file,source,bytes,sha256,downloaded_for
+GSE14468_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14468/matrix/,64607121,e669b102a7995c049c001d855d37ee82e804ff7c29aceb969312ffd1d7abfe5a,v9 traces (1 January 2027) and the rerun kit
+GPL570.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/,8471521,d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394,v9 traces (1 January 2027) and the rerun kit
+beataml_waves1to4_norm_exp_dbgap.txt,https://github.com/biodev/beataml2.0_data,281337180,d5745b9dbf46dba866a3c7370bb0ba73b363ecdd21e01cc1d916b4e3021e6f87,v9 traces (1 January 2027) and the rerun kit
+beataml_wv1to4_clinical.xlsx,https://github.com/biodev/beataml2.0_data,488278,bc692f647f93945e1cf883271af5501bf75c8af3e681676241093c198ed167ad,v9 traces (1 January 2027) and the rerun kit

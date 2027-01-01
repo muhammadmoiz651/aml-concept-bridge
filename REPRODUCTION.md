@@ -15,3 +15,13 @@ Waqar Ahmad, who took no part in the analysis, ran `concept_bridge_independent_r
 ## Correction to the comparison (29 December 2026)
 
 The v7 notebook rounded each rerun value to 4 decimals and accepted a difference of up to 0.0011 from the printed 3-decimal value, so the textbook balanced accuracy 0.390451 was accepted against the printed 0.391. The v8 notebook compares the unrounded value and accepts it only if it rounds to the printed value (|rerun − paper| ≤ 0.0005); it writes the full-precision value and the absolute difference. Under the new rule the v7 value 0.391 fails and the corrected 0.390 passes. Applying the new rule to the same 21 values (authors' rerun of the v8 notebook, 29 December 2026) gives 21 of 21; output: `outputs/reproduction_check/full_precision_check_v8.csv`. The largest differences are 0.000467 (DINOv2-B null 95th percentile, unrounded 0.377467, printed 0.377) and 0.000451 (textbook, 0.390451, printed 0.390). The analysis code (`code/`) is unchanged between v7-submission and v8-submission.
+
+## Trace runs (1 January 2027, v9)
+
+Three scripts were added so that every number the supervisor's audit could not trace to a case-level file now has one. Each was run on the public files (checksums in `provenance/public_data_checksums.csv`) with Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scipy 1.18.1 and scikit-learn 1.9.1:
+
+- `code/beataml_trace.py` repeats `beataml_eval.py` with the same seeds and draw order and stores every null and bootstrap vector. All nine rows of `original_results/beataml_results.csv` are reproduced exactly (no difference above 1e-12). Textbook raw accuracy 0.26455 and macro-F1 0.255084 now come from a stored confusion matrix.
+- `code/beataml_audit_b.py` gathers the cloud notebook cells behind Amendment 5's BeatAML outputs. Rerun from the public files, it reproduces `marker_validity_manual_counts_v2.csv` (Table 11, bootstrap intervals included), `manual_count_join.csv`, `covariates_BeatAML.csv`, `stratified_permutation.csv` and `similarity_BeatAML.csv` exactly.
+- `code/hovon_textbook_trace.py` rebuilds the HOVON textbook assignments: balanced accuracy 0.459384 (four classes) and 0.578805 (fusions), equal to the stored values.
+
+Tie convention: |rerun − paper| ≤ 0.0005 accepts a value exactly half-way between two printed values against both. None of the 21 values is that close: the largest difference, 0.000467, is 0.000033 short of the limit.

@@ -1,0 +1,14 @@
+analysis,encoder,null,draws,exceedances,p
+image->gene,dinobloom_b,random_gene_sets,1000,4,0.004995004995004995
+image->gene,dinobloom_b,permuted_concepts,10000,42,0.004299570042995701
+image->gene,dinobloom_b,expression_matched_genes,1000,7,0.007992007992007992
+"image->gene, marrow only",dinobloom_b,random_gene_sets,1000,2,0.002997002997002997
+"image->gene, blood only",dinobloom_b,random_gene_sets,1000,56,0.056943056943056944
+gene->image,dinobloom_b,random_gene_sets,1000,16,0.016983016983016984
+image->gene,dinov2_b,random_gene_sets,1000,1,0.001998001998001998
+image->gene,dinov2_b,permuted_concepts,10000,15,0.0015998400159984002
+image->gene,dinov2_b,expression_matched_genes,1000,10,0.01098901098901099
+"image->gene, marrow only",dinov2_b,random_gene_sets,1000,0,0.000999000999000999
+"image->gene, blood only",dinov2_b,random_gene_sets,1000,18,0.01898101898101898
+gene->image,dinov2_b,random_gene_sets,1000,13,0.013986013986013986
+textbook profiles,none,random_gene_sets,1000,68,0.06893106893106893
